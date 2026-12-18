@@ -1,0 +1,64 @@
+{
+  "app": {
+    "name": "Field Visit Log"
+  },
+  "network": {
+    "online": "Signal On",
+    "offline": "No Signal (Offline)",
+    "offlineBanner": "No signal — visits are saved safely on this phone.",
+    "toggleOnlineHint": "Tap to simulate signal loss or recovery",
+    "offlineSyncBlocked": "No signal. Visit saved locally — retry when back online."
+  },
+  "todayVisits": {
+    "title": "Today's Visits",
+    "subtitle": "Logged locally, synced when signal is available",
+    "logVisitCta": "+ Log Visit",
+    "syncAllCta": "Sync Pending",
+    "syncingCta": "Syncing...",
+    "emptyTitle": "No visits logged today",
+    "emptySubtitle": "Tap \"+ Log Visit\" to record your first shop visit. Works with or without signal.",
+    "summaryTotal": "Today",
+    "summarySynced": "Synced",
+    "summaryPending": "Waiting / Failed"
+  },
+  "logVisit": {
+    "title": "Log Shop Visit",
+    "shopNameLabel": "Shop Name",
+    "shopNamePlaceholder": "e.g. Patel General Store",
+    "outcomeLabel": "Visit Outcome",
+    "noteLabel": "Note",
+    "notePlaceholder": "Stock needs, follow-up details, or observations...",
+    "submitCta": "Save Visit",
+    "submittingCta": "Saving...",
+    "savedOnline": "Visit saved and synced.",
+    "savedOffline": "No signal — visit saved on phone.",
+    "savedSyncFailed": "Visit saved on phone, but sync failed. You can retry anytime."
+  },
+  "outcomes": {
+    "order_placed": "Order Placed",
+    "follow_up": "Follow-up Needed",
+    "closed": "Shop Closed",
+    "no_order": "No Order"
+  },
+  "syncStatus": {
+    "synced": "Synced",
+    "pending": "Pending Sync",
+    "syncing": "Syncing...",
+    "failed": "Sync Failed"
+  },
+  "actions": {
+    "retry": "Retry Sync"
+  },
+  "validation": {
+    "shopNameRequired": "Please enter the shop name.",
+    "shopNameTooLong": "Shop name must be 100 characters or fewer.",
+    "noteTooLong": "Note must be 500 characters or fewer."
+  },
+  "errors": {
+    "network": "Network connection failed. Your visit is still saved locally.",
+    "timeout": "Request timed out. Your visit is still saved locally.",
+    "unauthorized": "Session is unauthorized. Please check access.",
+    "forbidden": "You do not have permission to perform this action.",
+    "unknown": "Something went wrong while syncing."
+  }
+}
